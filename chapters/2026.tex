@@ -5979,3 +5979,243 @@ sign change in $e_2$, its reducibility condition becomes visible
 inside $\tau'$. Thus the $j$-induction factorization explains
 specialness of the annihilator orbit; a correspondence of arbitrary
 representation blocks requires further hypotheses.
+
+
+\notesection{2026-11-18}{Computation of Barycenter Parameters}
+
+Let
+\[
+G=\Sp_{2n}(\BC),\qquad
+L=\GL_m(\BC)\times\Sp_{2r}(\BC),\qquad n=m+r,
+\]
+and let $\BO_p\subset\mathfrak{sp}_{2r}$ be a birationally
+rigid nilpotent orbit. Consider the birationally induced cover
+\[
+\widetilde{\BO}
+=
+\mathrm{Bind}_L^G(\{0\}\times\BO_p).
+\]
+Assume that $p+(2^m)$ requires no type-$C$ collapse.
+Then the induced cover is the ordinary orbit $\BO_q$, where
+\[
+q=p+(2^m).
+\]
+Here the addition is rowwise, with partitions padded by zeros.
+
+Set
+\[
+X=\Spec(\BC[\BO_q]).
+\]
+In this situation, $W_X\simeq\BZ/2\BZ$,
+$H^2(\BO_q,\BC)=0$, and $X$ has a unique codimension-two
+symplectic leaf, with transverse singularity of type $A_1$.
+
+Let $P\subset G$ be the standard upper triangular parabolic
+with Levi factor $L$, and write $\mathfrak u_P$ for its
+nilradical. Put
+\[
+X_L=\Spec(\BC[\BO_p]).
+\]
+The induction construction gives a $\BQ$-factorial
+terminalization
+\[
+f:Y=G\times^P(X_L\times\mathfrak u_P)\longrightarrow X,
+\]
+where the fiber carries the standard $P$-action from
+parabolic induction.
+
+Let $S\subset Y^{\mathrm{reg}}$ be the resolved transverse
+slice. Thus
+\[
+S\simeq T^*\BP^1
+\longrightarrow \BC^2/\{\pm1\},
+\]
+and its exceptional curve is the zero section
+$C\simeq\BP^1$. If $E\subset Y$ denotes the exceptional
+prime divisor, then
+\[
+\mathcal O_{Y^{\mathrm{reg}}}(E)|_C
+\simeq N_{C/S}
+\simeq\mathcal O_{\BP^1}(-2).
+\]
+In particular,
+\[
+E\cdot C=-2.
+\]
+
+Restriction to $S$ identifies the one-dimensional
+Namikawa space with the local parameter space:
+\[
+\mathfrak P_X
+=H^2(Y^{\mathrm{reg}},\BC)
+\simeq H^2(S,\BC)
+\simeq\mathfrak h_1^*.
+\]
+Choose the sign of the fundamental weight $w$ so that
+\[
+\int_C w=1.
+\]
+On $S$, this is the first Chern class of
+$\pi_S^*\mathcal O_{\BP^1}(1)$.
+We do not assume that this line bundle extends to $Y$.
+
+The local barycenter parameter is
+\[
+\lambda_{\mathrm{bar}}=\frac12w,
+\]
+up to the action of $W_X$, which changes its sign.
+
+The character-to-line-bundle correspondence gives
+\[
+X^*(L)\simeq\Pic(Y),\qquad
+\chi\longmapsto\CL(\chi),
+\]
+and hence an isomorphism
+\[
+\eta:X^*(L)\otimes_{\BZ}\BC
+\xrightarrow{\sim}H^2(Y^{\mathrm{reg}},\BC),
+\qquad
+\chi\longmapsto
+c_1\bigl(\CL(\chi)|_{Y^{\mathrm{reg}}}\bigr).
+\]
+
+Let $\tau=\det_{\GL_m}$, a generator of $X^*(L)$, and write
+\[
+\eta(\tau)=c\,w.
+\]
+Pairing this equality with $[C]$ gives
+\[
+c
+=\int_C\eta(\tau)
+=\deg\bigl(\CL(\tau)|_C\bigr).
+\]
+We compute its absolute value using divisor classes.
+
+Set
+\[
+H=\Pic(Y^{\mathrm{reg}})=Cl(Y).
+\]
+There are short exact sequences
+\[
+0\longrightarrow\BZ[\CL(\tau)]
+\longrightarrow H
+\longrightarrow\Pic(\BO_p)
+\longrightarrow0
+\]
+and
+\[
+0\longrightarrow\BZ[E]
+\longrightarrow H
+\longrightarrow\Pic(\BO_q)
+\longrightarrow0.
+\]
+Both orbit Picard groups are finite. Consequently,
+\[
+[H:\BZ[\CL(\tau)]]=|\Pic(\BO_p)|,
+\qquad
+[H:\BZ[E]]=|\Pic(\BO_q)|.
+\]
+
+For a finitely generated abelian group $H$ of rank one,
+elements $a,b$ generating finite-index subgroups, and a
+homomorphism $d:H\to\BZ$ with $d(b)\ne0$, one has
+\[
+\left|\frac{d(a)}{d(b)}\right|
+=
+\frac{[H:\BZ a]}{[H:\BZ b]}.
+\]
+Indeed, writing $H/H_{\mathrm{tor}}=\BZ h$ and
+$\bar a=uh$, $\bar b=vh$, the two indices are
+$|u|\,|H_{\mathrm{tor}}|$ and
+$|v|\,|H_{\mathrm{tor}}|$, while $d$ kills torsion.
+
+Apply this observation to the degree map
+\[
+d:H\longrightarrow\BZ,\qquad
+[\mathcal M]\longmapsto\deg(\mathcal M|_C).
+\]
+We obtain
+\[
+\left|
+\frac{\deg(\CL(\tau)|_C)}{E\cdot C}
+\right|
+=
+\frac{|\Pic(\BO_p)|}{|\Pic(\BO_q)|}.
+\]
+Since $E\cdot C=-2$, it follows that
+\[
+\boxed{
+|c|
+=
+2\frac{|\Pic(\BO_p)|}{|\Pic(\BO_q)|}.
+}
+\]
+
+The sign of $c$ is determined by the associated-line-bundle
+convention. If $\CL(\tau)$ is relatively ample, then $c>0$.
+For the upper triangular parabolic, with $\CL(\tau)$ defined
+to have fiber character $\tau$ at the base point,
+$\CL(\det)$ is the pullback of the determinant of the
+tautological bundle, so $c<0$.
+Replacing $\tau$ by $-\tau$ reverses this sign.
+
+Finally,
+\[
+\eta^{-1}(\lambda_{\mathrm{bar}})
+=\frac{1}{2c}\tau.
+\]
+Therefore the barycenter orbit in the determinant coordinate is
+\[
+\boxed{
+\left\{
+\pm\frac{|\Pic(\BO_q)|}
+         {4|\Pic(\BO_p)|}\,\tau
+\right\}.
+}
+\]
+
+
+\notesection{2026-11-23}{Principle Bundle is Etale Locally Ttivial}
+
+Let $G$ be an algebraic group, $X$ be an algebraic variety. 
+
+\begin{defn}
+  A principle $G$-bundle over $X$ is a pair $(P,\pi)$, where $P$ is an algebraic $G$-variety and $\pi:P\to X$ is a faithfully flat and locally of finite presentation morphism, such that there is an isomorphism
+   \defmap{\Phi}{G \times P}{P \times_{X} P}{(g,p)}{(g\cdot p, p)}
+\end{defn}
+
+\begin{prop}
+  A pair $(P,\pi)$ is a principle $G$-bundle over $X$ if and only if there exists an etale cover $\tilde{X} \to X$ such that there is a $G$-equivariant isomorphism (over $\tilde{X}$)
+  \[
+    P \times_{X} \tilde{X} \cong G \times \tilde{X}
+  \]
+\end{prop}
+
+\begin{proof}
+  If such etale cover $\tilde{X}$ exists, we prove that $\Phi$ is an isomorphism. Base change $\Phi$ along the etale cover $\tilde{X} \to X$ gives a morphism
+  \[
+    \Phi \times_{X} \tilde{X}: G \times P \times_{X} \tilde{X} \to P \times_{X} P \times_{X} \tilde{X}.
+  \]
+  We have isomorphisms
+  \begin{align*}
+    G \times P \times_{X} \tilde{X} &\cong G \times (P \times_{X} \tilde{X}) \cong G \times (G \times \tilde{X}) \cong G \times G \times \tilde{X},\\
+    P \times_{X} P \times_{X} \tilde{X} &\cong (P \times_{X} \tilde{X}) \times_{\tilde{X}} (P \times_{X} \tilde{X}) \cong (G \times \tilde{X}) \times_{\tilde{X}} (G \times \tilde{X}) \cong G \times G \times \tilde{X}.
+  \end{align*}
+  Under these isomorphisms, the morphism $\Phi \times_{X} \tilde{X}$ is identified with the morphism
+  \[
+    G \times G \times \tilde{X} \to G \times G \times \tilde{X}, \quad (g_1, g_2, x) \mapsto (g_1 g_2, g_2, x),
+  \]
+  which is an isomorphism. Since $\tilde{X} \to X$ is an etale cover, the morphism $\Phi$ is an isomorphism.
+
+  And since $G \times \tilde{X} \to \tilde{X}$ is smooth and surjective, the morphism $P \times_{X} \tilde{X} \to \tilde{X}$ is smooth and surjective. By descent, $\pi: P \to X$ is faithfully flat and locally of finite presentation. Therefore, $(P,\pi)$ is a principle $G$-bundle over $X$.
+
+  Conversely, if $(P,\pi)$ is a principle $G$-bundle over $X$. Since $\pi: P \to X$ is smooth and surjective, it admits a section etale locally. That is, there exists an etale cover $\tilde{X} \to X$ such that there is a section $s: \tilde{X} \to P \times_X \tilde{X}$ of the morphism $\tilde{\pi} = \pi \times_X \tilde{X}: P \times_X \tilde{X} \to \tilde{X}$. Therefore, we can define a morphism
+  \defmap{\Psi}{G \times \tilde{X}}{P \times_X \tilde{X}}{(g,x)}{g \cdot s(x)}
+  Next, we construct the inverse morphism of $\Psi$. Since $s$ is a section of $\tilde{\pi}$, we have $(z,s(\tilde{\pi}(z))) \in (P \times_X \tilde{X}) \times_{\tilde{X}} (P \times_X \tilde{X})$ for any $z \in P \times_X \tilde{X}$.
+  The inverse morphism $\Psi^{-1}$ is given by:
+  \defmap{\Psi^{-1}}{P \times_X \tilde{X}}{G \times \tilde{X}}{z}{(\mathrm{Pr}_{G}(\tilde{\Phi}^{-1}((z,s(\tilde{\pi}(z))))),\tilde{\pi}(z))} 
+\end{proof}
+
+\begin{rk}
+  This proposition show that principle bundles are etale locally trivial. But in general, they are not necessarily Zariski locally trivial. For example, the principle $\mu_2$-bundle $\pi: \BG_m \to \BG_m, z \mapsto z^2$ is not Zariski locally trivial, since $t$ has no square root in $\BC(t)$.
+\end{rk}
